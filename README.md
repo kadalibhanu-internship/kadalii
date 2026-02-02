@@ -12,7 +12,7 @@ This project demonstrates running Strapi locally, creating a content type, and m
 
 1. Clone the repository
 ```bash
-git clone https://github.com/kadalibhanu-internship/kadalii.git
+git clone https://github.com/strapi/strapi.git
 cd my-strapi-project
 # Next install dependencies
 npm install
