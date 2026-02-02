@@ -8,21 +8,28 @@ This project demonstrates running Strapi locally, creating a content type, and m
 - npm
 - Git
 
-# setup steps
+## Setup Steps
 
 1. Clone the repository
 ```bash
-git clone https://github.com/strapi/strapi.git
+git clone https://github.com/kadalibhanu-internship/kadalii.git
 cd my-strapi-project
-# Next install dependencies
-npm install
-# run strapi locally
-npm run develop
-# open admin panel
-https://localhost:1337/admin
+# # create a strapi project locally
+npx create-strapi-app my-strapi-project
 
-# create content type
-like Article (title,body,published,image)
-#api endpoints
-GET api/articles
+# run strapi locally
+cd my-strapi-project
+npm run develop
+
+# start admin panel---open the browser
+http://localhost:1337/admin
+create admin user and login
+
+##  create sample content type
+create article collection type with fileds give like title ,body,published,images
+
+finally push project to github.
+
+
+
 
